@@ -1,6 +1,7 @@
 
-#include "platt2\hal\serialPort.hpp"
-#include "platt2\robot\subsystems\externalLink\piLink.hpp"
+
+#include "platt2/hal/serialPort.hpp"
+#include "platt2/robot/subsystems/externalLink/piLink.hpp"
 #include "pros/rtos.hpp"
 #include <iostream>
 #include <memory>

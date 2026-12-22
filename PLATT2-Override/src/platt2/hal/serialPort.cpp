@@ -1,6 +1,6 @@
 #pragma once
 
-#include "platt2\hal\serialPort.hpp"
+#include "platt2/hal/serialPort.hpp"
 #include "pros/error.h"
 #include "pros/rtos.hpp"
 
